@@ -2,6 +2,8 @@
 PERFORMANCE ANALYSIS OF THE NETWORK WITH CSMA/CD
 # NS2 Simulation: CSMA/CD Network Performance
 
+# NAME :SATHISH S
+# REG NO : 212223063006
 ## 🎯 AIM
 To write an NS2 program to observe the performance of the network with Carrier Sense Multiple Access/Collision Detection (CSMA/CD).
 
@@ -32,7 +34,7 @@ To write an NS2 program to observe the performance of the network with Carrier S
 19. At a specific time, call the finish procedure.  
 20. Stop the program.
 ## PROGRAM:
-
+```tcl
 #Lan simulation – mac.tcl setns [new Simulator] #define color for data flows
 $ns color 1 blue
 $ns color 2 red
@@ -88,22 +90,14 @@ $nsat 7.0 "$ftp stop"
 $ns at 7.5 "$cbr stop"
 $ns at 8.0 "finish"
 $ns run
+```
+
+## MODEL OUTPUT
+
+<img width="490" height="570" alt="image" src="https://github.com/user-attachments/assets/cf784265-4dc6-4826-8551-13ec10bd2fba" />
 
 
-## 📊 MODEL OUTPUT
-<img src="C:\Users\Latha\OneDrive\Pictures\Screenshots\code block 2.png" alt="Code block 2" width="200"/>
 
-
-## 📝 MARK ALLOCATION
-
-| Criteria      | Total Marks | Marks Obtained |
-|---------------|-------------|----------------|
-| Performance   | 20          |                |
-| Observation   | 20          |                |
-| Record        | 20          |                |
-| Output        | 20          |                |
-| Viva          | 20          |                |
-| **Total**     | **100**     |                |
-
-## ✅ RESULT
+## RESULT
 Thus, the performance of the network with Carrier Sense Multiple Access/Collision Detection is verified using NS2 simulation.
+
